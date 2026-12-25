@@ -1,0 +1,10 @@
+.venv/
+.op-capture-profile/
+__pycache__/
+*.results.json
+sitemap.json
+pages*.json
+wave*.json
+templates.json
+batch_plan.json
+menu_probe.json
